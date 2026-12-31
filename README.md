@@ -2,6 +2,7 @@
 
 A lightweight, zero-cost attendance tracking and reporting system built with **Google Sheets** and **Google Apps Script**. Designed for small teams and operations admins who need a reliable **Roster → Form → Database → Dashboard** workflow without paying for bloated HR SaaS subscriptions.
 
+[Google sheet preview](https://docs.google.com/spreadsheets/d/1OX2n-fTjlZLpfB44fZcnEbO0c9zhtz1lq7zls1dsDoM/edit?usp=sharing)
 ---
 
 ## ✨ Key Features
