@@ -49,7 +49,7 @@ A lightweight, zero-cost attendance tracking and reporting system built with **G
 
 | Daily Attendance Form | Live Analytics Dashboard |
 | :---: | :---: |
-| ![Attendance Form](assets/form-preview.png) | ![Dashboard](assets/dashboard-preview.png) |
+| ![Attendance Form](assets/Attendance-Form-Preview.png) | ![Dashboard](assets/dashboard-preview.png) |
 
 ---
 
